@@ -276,7 +276,7 @@ disk is twenty lines of FORTH that does exactly that.
 |---|---|---|---|
 | `GREN` | K | `( f -- )` | `1 GREN` loads the graphics module. **Must be the first word of a definition file** — the module lands where the dictionary would grow. |
 | `SREN` | K | `( f -- )` | `1 SREN` loads the sound module. Same rule. |
-| `RND` | K | `( lo hi -- n )` | A random number in the range, inclusive. |
+| `RND` | K | `( lo hi -- n )` | A random number in the range, **inclusive at both ends** — `1 6 RND` rolls a die. `hi` must not be less than `lo`: reversed, the range is read as a huge unsigned number and the answer is meaningless. |
 | `SEED` | K | `( n -- )` | Restart the random sequence, so a run can be repeated exactly. |
 | `CALL` | K | `( addr -- )` | `JSR` to machine code. How FORTH reaches the ROM. |
 | `BYE` | K | `( -- )` | Quit to ProDOS. |
