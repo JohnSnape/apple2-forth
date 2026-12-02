@@ -13,6 +13,7 @@ reference/
 
 # ---- build output, all of it regenerable ----
 build/
+dist/
 merlin8/
 verified/
 *.po

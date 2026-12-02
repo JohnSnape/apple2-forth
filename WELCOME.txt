@@ -1,0 +1,21 @@
+( WELCOME - what the beta disk says at boot.  )
+( tools/mkbeta.sh installs this file as        )
+( STARTUP, which the kernel runs after         )
+( FORTH.WORDS and before the first prompt.     )
+( It only prints.  Nothing here advances DP,   )
+( so none of it enters the source log and a    )
+( tester's own SAVE will not pick it up.       )
+CR
+." Beta disk.  Please type in CAPITALS." CR
+." The prompt is the ~" CR
+CR
+." WORDS         the whole vocabulary" CR
+." CAT           the files on this disk" CR
+." .S            what is on the stack" CR
+CR
+." LOAD CHOOSER  pick a sample by number" CR
+." LOAD MATH     or MONEY SCREEN BITS SEQ" CR
+."               MUSIC PADDLE" CR
+CR
+." 2 3 + .       to start with" CR
+CR

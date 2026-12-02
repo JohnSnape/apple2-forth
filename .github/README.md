@@ -161,7 +161,27 @@ left under `$2000`.
 | `SHAPES.SHP.S.txt`, `TUNES.SND.S.txt` | Sample data for the two modules |
 | `SAMPLE_01.txt` … `SAMPLE_07.txt` | Sample programs, as ProDOS text files |
 | `STARTUP.txt`, `CHOOSER.txt` | What a turnkey disk runs |
+| `WELCOME.txt` | What the beta disk prints at boot, installed on it as `STARTUP` |
 | `tools/` | The build kit, the three checkers, and the AppleWin configuration for an enhanced IIe |
+
+## Documents
+
+| | |
+|---|---|
+| [`GETTING-STARTED.md`](../GETTING-STARTED.md) | Booting it, the first five minutes, what the system's `~`, `OK`, `?` and `ERR` mean, saving work, the samples, and what to report |
+| [`LANGUAGE-REFERENCE.md`](../LANGUAGE-REFERENCE.md) | All 158 words with stack effects, grouped by job, saying which need a module loaded first — and what is deliberately not there |
+
+## The beta disk
+
+```sh
+bash tools/mkbeta.sh
+```
+
+builds an 800K ProDOS image in `dist/`: the system, the seven samples, and
+a boot message instead of a turnkey program, so the disk explains itself
+and then leaves the tester at the prompt. It needs
+[CiderPress II](https://github.com/fadden/CiderPress2) and a copy of
+`PRODOS` — set both paths at the top of the script.
 
 ## Acknowledgements
 
